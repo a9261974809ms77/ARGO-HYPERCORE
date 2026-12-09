@@ -6,6 +6,8 @@
 
 **Affiliation:** Independent Researcher
 
+**ORCID:** [0009-0005-0629-0525](https://orcid.org/0009-0005-0629-0525)
+
 **Version:** 1.0.0
 
 **Publication Date:** December 9, 2026
