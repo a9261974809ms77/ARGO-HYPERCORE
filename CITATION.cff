@@ -1,28 +1,21 @@
 cff-version: 1.2.0
-message: "If you reference ARGO HYPERCORE in your research or engineering work, please cite this project."
-
-title: "ARGO HYPERCORE: Adaptive Architecture for Autonomous Intelligent Agents"
-
-type: software
+message: "If you reference ARGO HYPERCORE, please cite the following preprint."
+title: "ARGO HYPERCORE"
+version: "1.0.0"
+date-released: "2026-12-09"
 
 authors:
   - family-names: "Elagin"
     given-names: "Rostislav"
     affiliation: "Independent Researcher"
 
-version: "1.0.0"
-
 repository-code: "https://github.com/a9261974809ms77/ARGO-HYPERCORE"
 
 abstract: >
-  ARGO HYPERCORE is a research and engineering initiative
-  focused on adaptive artificial intelligence architecture,
-  autonomous intelligent agents, persistent memory,
-  human-AI collaboration, hardware integration,
-  distributed intelligence and controlled evolution
-  under human authority.
-  Founded by Rostislav Elagin with research and
-  development assistance from ChatGPT (OpenAI).
+  ARGO HYPERCORE is a conceptual adaptive intelligence
+  architecture for autonomous agents, persistent memory,
+  model-independent intelligence and human-controlled
+  hardware integration.
 
 keywords:
   - Artificial Intelligence
@@ -32,7 +25,17 @@ keywords:
   - Cognitive Architecture
   - Human-AI Collaboration
   - Hardware Integration
-  - Distributed Intelligence
   - Industrial Automation
-  - Agent Safety
+  - AI Safety
   - ARGO HYPERCORE
+
+preferred-citation:
+  type: unpublished
+  title: "ARGO HYPERCORE v1.0.0: Adaptive Intelligence Architecture for Autonomous Agents, Persistent Memory and Human-Controlled Hardware Integration"
+  authors:
+    - family-names: "Elagin"
+      given-names: "Rostislav"
+  year: 2026
+  month: 12
+  doi: "10.6084/m9.figshare.35263090"
+  url: "https://doi.org/10.6084/m9.figshare.35263090"
